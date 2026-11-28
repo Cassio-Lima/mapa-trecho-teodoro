@@ -1,0 +1,11 @@
+{
+  "name": "Trecho Teodoro de Oliveira - Igrejinha de Macaé de Cima",
+  "short_name": "Trecho Teodoro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2efe6",
+  "theme_color": "#D64500",
+  "lang": "pt-BR"
+}
